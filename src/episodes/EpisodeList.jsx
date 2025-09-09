@@ -11,7 +11,7 @@ export default function EpisodeList({
     <section className="episodes">
       <h2>{name}</h2>
       <ol>
-        {episodes.map((episode) => (
+        {episodes?.map((episode) => (
           <li
             key={episode.number}
             onClick={() => setSelectedEpisode(episode)}
